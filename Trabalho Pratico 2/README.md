@@ -23,9 +23,9 @@ O compilador traduz programas escritos na linguagem definida para pseudo-código
 | `yacctrabalho.py` | Analisador sintático e gerador de código (Yacc) — o compilador em si. |
 | `Gramatica.txt` | Gramática independente de contexto usada como base. |
 | `input1.txt` … `input5.txt` | Programas de exemplo na linguagem, correspondentes aos 5 testes do relatório. |
-| `relatorio.pdf` | Relatório de desenvolvimento. |
+| `Relatorio.pdf` | Relatório de desenvolvimento. |
 
-O relatório completo com a gramática, as decisões de desenho e as regras de tradução para Assembly explicadas em detalhe pode ser consultado em `relatorio.pdf`.
+O relatório completo com a gramática, as decisões de desenho e as regras de tradução para Assembly explicadas em detalhe pode ser consultado em `Relatorio.pdf`.
 
 ## Elaborado por:
 
