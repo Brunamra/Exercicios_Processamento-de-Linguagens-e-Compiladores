@@ -1,0 +1,62 @@
+
+Programa : Corpo
+  | Glob
+  | Glob Corpo
+
+   Corpo : Ope
+         | Corpo Ope
+  
+   Glob: Decl
+     | Glob Decl
+  
+  Decl : INT NOME
+  | INT NOME ATR NUMERO
+  | INT NOME ATR NOME
+  | Fundecl DEFINE NOME Programa RETURN NOME ‘)’
+  | Fundecl DEFINE NOME Programa RETURN NUMERO ‘)’
+  | Fundecl DEFINE NOME RETURN NUMERO ‘)’
+  
+  Fundecl : NOME ’(’ ’)’ ’(’
+ 
+  Ope : Atrib
+    | Se
+    | Enquanto
+    | Escrever
+    | PRINT ‘(‘ Frase ‘)’
+
+   Frase : NOME
+      | Frase NOME
+
+   Atrib : NOME ATR Expr
+         | NOME ATR LER
+
+   Se : SE Cond ENTAO Corpo FIM
+      | SE Cond ENTAO Corpo SENAO Corpo FIM
+
+Enquanto : ENQUANTO Cond FAZ Corpo FIM
+
+Escrever : ESCREVER Expr
+
+Expr : NOME ‘(‘ ‘)’
+     | Var
+     | NUMERO
+     | ‘+’ ‘(‘ Expr VIRG Expr ‘)’
+     | ‘-’ ‘(‘ Expr VIRG Expr ‘)’
+     | ‘*’ ‘(‘ Expr VIRG Expr ‘)’
+     | ‘/’ ‘(‘ Expr VIRG Expr ‘)’
+     | ‘%’ ‘(‘ Expr VIRG Expr ‘)’
+     | Cond
+     | ‘(‘ Expr ‘)’
+
+Cond : MAIOR ‘(‘ Expr VIRG Expr ‘)’
+     | MENOR ‘(‘ Expr VIRG Expr ‘)’
+     | MAIORI ‘(‘ Expr VIRG Expr ‘)’
+     | MENORI ‘(‘ Expr VIRG Expr ‘)’
+     | IGUAL ‘(‘ Expr VIRG Expr ‘)’
+     | DIF ‘(‘ Expr VIRG Expr ‘)’
+     | E ‘(‘ Cond VIRG Cond ‘)’
+     | OU ‘(‘ Cond VIRG Cond ‘)’
+     | NEG ‘(‘ Cond ‘)’
+     | ’(’ Cond ’)’
+
+Var : NOME
