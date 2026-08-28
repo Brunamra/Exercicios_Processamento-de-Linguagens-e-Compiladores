@@ -6,7 +6,7 @@ Trabalhos práticos desenvolvidos no âmbito da unidade curricular de **Processa
 
 ```
 .
-├── TP1-expressoes-regulares/
+├── Trabalho Prático 1 - Expressões Regulares/
 │   ├── conversor.py
 │   ├── alunos.csv, alunos2.csv, alunos3.csv
 │   ├── poema.py
@@ -14,7 +14,7 @@ Trabalhos práticos desenvolvidos no âmbito da unidade curricular de **Processa
 │   ├── trabalho.pdf
 │   └── README.md
 │
-└── TP2-compilador/
+└── Trabalho Prático 2 - Compilador/
     ├── lextrabalho.py
     ├── yacctrabalho.py
     ├── Gramatica.txt
@@ -25,8 +25,8 @@ Trabalhos práticos desenvolvidos no âmbito da unidade curricular de **Processa
 
 ## Trabalhos
 
-- **[TP1 — Expressões Regulares em Python](./Trabalho Pratico 1)**: conversor de CSV para JSON e classificador de poemas/prosa, ambos baseados em expressões regulares.
-- **[TP2 — Compilador de Linguagem Imperativa](./Trabalho Pratico 2)**: compilador para uma linguagem imperativa simples, desenvolvido com Lex/Yacc (PLY), que gera Assembly para a Máquina Virtual EWVM.
+- **[TP1 — Expressões Regulares em Python]**: conversor de CSV para JSON e classificador de poemas/prosa, ambos baseados em expressões regulares.
+- **[TP2 — Compilador de Linguagem Imperativa]**: compilador para uma linguagem imperativa simples, desenvolvido com Lex/Yacc (PLY), que gera Assembly para a Máquina Virtual EWVM.
 
 Cada pasta tem o seu próprio `README.md` com uma descrição detalhada.
 
