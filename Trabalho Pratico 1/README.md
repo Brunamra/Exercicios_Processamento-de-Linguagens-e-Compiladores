@@ -1,6 +1,6 @@
 # Trabalho Prático 1 — Expressões Regulares em Python
 
-Dois exercícios desenvolvidos no âmbito da unidade curricular de **Processamento de Linguagens e Compiladores, Ciências da Computação, 2022**, focados na utilização de expressões regulares em Python.
+Dois exercícios desenvolvidos no âmbito da unidade curricular de **Processamento de Linguagens e Compiladores, Ciências da Computação 2022**, focados na utilização de expressões regulares em Python.
 
 1. [Conversor CSV → JSON](#1-conversor-csv--json)
 2. [Classificador de Poemas e Prosa](#2-classificador-de-poemas-e-prosa)
