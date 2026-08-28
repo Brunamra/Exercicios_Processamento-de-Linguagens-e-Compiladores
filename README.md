@@ -1,6 +1,6 @@
-# Processamento de Linguagens e Compiladores — Grupo-6
+# Processamento de Linguagens e Compiladores
 
-Trabalhos práticos desenvolvidos no âmbito da unidade curricular de **Processamento de Linguagens e Compiladores**, Licenciatura em Ciências da Computação.
+Trabalhos práticos desenvolvidos no âmbito da unidade curricular de **Processamento de Linguagens e Compiladores**, Licenciatura em Ciências da Computação 2023.
 
 ## Estrutura do repositório
 
@@ -19,21 +19,19 @@ Trabalhos práticos desenvolvidos no âmbito da unidade curricular de **Processa
     ├── yacctrabalho.py
     ├── Gramatica.txt
     ├── input1.txt … input5.txt
-    ├── plc21TP2gr06-3.pdf
+    ├── Relatorio.pdf
     └── README.md
 ```
 
 ## Trabalhos
 
-- **[TP1 — Expressões Regulares em Python](./TP1-expressoes-regulares)**: conversor de CSV para JSON e classificador de poemas/prosa, ambos baseados em expressões regulares.
-- **[TP2 — Compilador de Linguagem Imperativa](./TP2-compilador)**: compilador para uma linguagem imperativa simples, desenvolvido com Lex/Yacc (PLY), que gera Assembly para a Máquina Virtual EWVM.
+- **[TP1 — Expressões Regulares em Python](./Trabalho Pratico 1)**: conversor de CSV para JSON e classificador de poemas/prosa, ambos baseados em expressões regulares.
+- **[TP2 — Compilador de Linguagem Imperativa](./Trabalho Pratico 2)**: compilador para uma linguagem imperativa simples, desenvolvido com Lex/Yacc (PLY), que gera Assembly para a Máquina Virtual EWVM.
 
-Cada pasta tem o seu próprio `README.md` com uma descrição detalhada, instruções de utilização e exemplos.
+Cada pasta tem o seu próprio `README.md` com uma descrição detalhada.
 
-## Autores
+## Elaborado por:
 
 - Bruno Miguel Fernandes Araújo (a97509)
 - Bruna Micaela Rodrigues Araújo (a84914)
 - Filipe José Silva Castro (a96156)
-
-Grupo-6, Licenciatura em Ciências da Computação.
